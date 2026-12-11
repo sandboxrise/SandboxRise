@@ -10,6 +10,11 @@ A **small, intentional media set** is included so visitors can identify the publ
 | [`assets/email-rise-mark.jpg`](../assets/email-rise-mark.jpg) | Published brand mark used in email presentation | SandboxRise brand rights reserved |
 | [`assets/og-index.jpg`](../assets/og-index.jpg) | Published Home social-preview art | SandboxRise brand rights reserved |
 | [`assets/github-hero.svg`](../assets/github-hero.svg) | Decorative glass-style GitHub header, **not** a logo replacement | SandboxRise documentation visual; see brand notice |
+| [`assets/glass-focus.svg`](../assets/glass-focus.svg) | Glass panel for the three focus areas | SandboxRise documentation visual; not a logo replacement |
+| [`assets/glass-story.svg`](../assets/glass-story.svg) | Glass story heading; the original artwork is shown separately | SandboxRise documentation visual; not a logo replacement |
+| [`assets/glass-library.svg`](../assets/glass-library.svg) | Brand/licence/policy reference cards | SandboxRise documentation visual; not a logo replacement |
+| [`assets/glass-policy.svg`](../assets/glass-policy.svg) | Official-policy versus manual-update explanation | SandboxRise documentation visual; not a logo replacement |
+| [`assets/glass-contact.svg`](../assets/glass-contact.svg) | Closing contact visual; live email link remains in Markdown | SandboxRise documentation visual; not a logo replacement |
 | [`fonts/dm-sans.woff2`](../fonts/dm-sans.woff2) | DM Sans local font | [Full family-specific SIL OFL](../licenses/OFL-DM-Sans.txt) |
 | [`fonts/space-grotesk.woff2`](../fonts/space-grotesk.woff2) | Space Grotesk local font | [Full family-specific SIL OFL](../licenses/OFL-Space-Grotesk.txt) |
 

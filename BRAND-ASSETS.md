@@ -7,7 +7,7 @@ The SandboxRise name, orange **SANDBOX** / black **RISE** presentation, original
 - [`assets/favicon-rise.png`](assets/favicon-rise.png) — published browser-tab mark.
 - [`assets/email-rise-mark.jpg`](assets/email-rise-mark.jpg) — published email mark.
 - [`assets/og-index.jpg`](assets/og-index.jpg) — published Home social-preview image.
-- [`assets/github-hero.svg`](assets/github-hero.svg) — a GitHub documentation banner; it is **not** a replacement logo.
+- [`assets/github-hero.svg`](assets/github-hero.svg) and [`assets/glass-*.svg`](docs/ASSET-INDEX.md) — decorative GitHub documentation visuals; they are **not** replacement logos. The asset index links each actual panel.
 
 **Visible/downloadable does not mean freely reusable.** Making a media file available in a public repository does not grant an open-source licence to the SandboxRise identity, story, marketing copy, artwork or derivatives. The separate MIT notice concerns covered software code, not these brand elements; the font licences apply only to their respective fonts.
 

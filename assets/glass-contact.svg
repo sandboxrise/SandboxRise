@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="221" viewBox="0 0 1200 221" role="img">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7f5f0"/><stop offset=".53" stop-color="#f3eee5"/><stop offset="1" stop-color="#e9e4db"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".91"/><stop offset=".55" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity=".73"/></linearGradient>
+ <linearGradient id="orange" x2="1" y2="1"><stop stop-color="#ffad78"/><stop offset="1" stop-color="#ef6c39"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f88345" stop-opacity=".42"/><stop offset="1" stop-color="#f88345" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0V31" fill="none" stroke="#9d9c90" stroke-opacity=".12"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#76523a" flood-opacity=".12"/></filter>
+ <clipPath id="clip"><rect width="1200" height="221" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="1200" height="221" fill="url(#bg)"/><rect width="1200" height="221" fill="url(#grid)"/><circle cx="1050" cy="60" r="310" fill="url(#glow)"/><circle cx="250" cy="281" r="245" fill="url(#glow)" opacity=".38"/><path d="M50 35C310 20 390 69 575 33" stroke="#fff" stroke-opacity=".58" stroke-width="2" fill="none"/><title>Get in touch with SandboxRise</title><desc>A glass-style closing card; the clickable email address follows as regular Markdown.</desc><circle cx="60" cy="41" r="5" fill="#ed713e"/><text x="78" y="47" fill="#676560" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" letter-spacing="3">05 / START A CONVERSATION</text><rect x="60" y="65" width="1080" height="137" rx="24" fill="url(#glass)" stroke="#fff" stroke-opacity=".9" stroke-width="2" filter="url(#shadow)"/><text x="90" y="150" fill="#252625" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="39" letter-spacing="-1">Build with clarity. Rise with purpose.</text><circle cx="1071" cy="132" r="41" fill="url(#orange)"/><path d="M1052 132H1088M1075 119L1088 132L1075 145" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
